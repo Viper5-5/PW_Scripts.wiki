@@ -14,6 +14,8 @@ _side - side the airship will spawn as
 - 3: indep
 - n/a (default): blufor
 
+Additional syntax
+[SpawnPos] call fnc_spawn_205;
 
 # 109-Class
 
@@ -28,6 +30,8 @@ _side - side the airship will spawn as
 - 3: indep
 - n/a (default): blufor
 
+Additional syntax
+[SpawnPos] call fnc_spawn_109;
 
 # Anura-Class
 
@@ -41,3 +45,6 @@ _side - side the airship will spawn as
 - 2: opfor
 - 3: indep
 - n/a (default): blufor
+
+Additional syntax
+[SpawnPos] call fnc_spawn_anura;
